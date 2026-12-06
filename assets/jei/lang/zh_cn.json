@@ -1,0 +1,10 @@
+{
+  "jei.setting.cheat_mode": "作弊模式",
+  "jei.setting.cheat_mode.tooltip": "在物品面板上右键直接获得一个该物品，与创造模式物品栏一致。",
+  "jei.setting.tooltips": "物品提示",
+  "jei.setting.tooltips.tooltip": "指针停在配方格子上时显示物品名称。",
+  "jei.setting.centred_search": "居中搜索框",
+  "jei.setting.centred_search.tooltip": "窗口下方有空间时，把物品面板的搜索框放在窗口正下方，与 JEI 一致。",
+  "jei.setting.tooltip_lines": "提示框附加行",
+  "jei.setting.tooltip_lines.tooltip": "在每个物品提示框里加一行所属模组（命名空间）；开启高级提示框（F3+H）时再加注册名。"
+}

@@ -1,0 +1,10 @@
+{
+  "jei.setting.cheat_mode": "Cheat mode",
+  "jei.setting.cheat_mode.tooltip": "A right click in the item panel gives one of the item, as the creative inventory does.",
+  "jei.setting.tooltips": "Item tooltips",
+  "jei.setting.tooltips.tooltip": "Show an item's name while the pointer is over a recipe slot.",
+  "jei.setting.centred_search": "Centred search bar",
+  "jei.setting.centred_search.tooltip": "Put the item panel's search box under the window when there is room, as JEI's is.",
+  "jei.setting.tooltip_lines": "Tooltip lines",
+  "jei.setting.tooltip_lines.tooltip": "Add the item's mod (its namespace) to every tooltip, and with advanced tooltips (F3+H) its registry id too."
+}
