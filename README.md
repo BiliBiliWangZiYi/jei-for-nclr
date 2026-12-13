@@ -1,6 +1,6 @@
 # JEI 物品管理器 for NCLR
 
-Port of [JEI 物品管理器](https://github.com/mezz/JustEnoughItems) to the Horizon mod API, built for the pinned 6-patch SDK (`69ab572` + patches 0001-0006).
+Port of [JEI 物品管理器](https://github.com/mezz/JustEnoughItems) to the Horizon mod API, built for the current NCLR engine (`69ab572` + NCLR's 45 iOS patches + NclRf's engine series).
 
 - Mod id: `jei`
 - Version: `0.8.2`
